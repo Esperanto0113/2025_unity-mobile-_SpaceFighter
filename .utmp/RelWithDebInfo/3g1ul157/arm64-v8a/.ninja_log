@@ -1,0 +1,10 @@
+# ninja log v5
+1	859	1764152503030719015	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	5a0e6eea38a6e208
+2	869	1764152503041884227	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	4cf57fca0ead4fea
+1	871	1764152503043490679	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ab86b37986ec726b
+2	905	1764152503078632685	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	ebc0a7e64ec85fa1
+1	913	1764152503085810202	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1c591480d066d23f
+3	968	1764152503142141760	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	ecbde9fad530def1
+2	1023	1764152503197523697	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	3964fd324b7782b5
+0	1048	1764152503221360574	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	b3e0c7f628d061f4
+1048	1143	1764152503318843076	/Users/tung/VR_AR/SpaceFighter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3g1ul157/obj/arm64-v8a/libgame.so	17a48ba5e143a6ce
